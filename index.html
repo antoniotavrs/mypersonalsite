@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antonio Tavares | TI, Redes & Infraestrutura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Efeito de fundo tecnológico -->
+  <div class="bg-grid"></div>
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+
+  <!-- Navegação -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">
+        <span class="logo-bracket">&lt;</span>AT<span class="logo-dot">.</span>dev<span class="logo-bracket">/&gt;</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre">Sobre</a>
+        <a href="#competencias">Competências</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#formacao">Formação</a>
+        <a href="#contato" class="btn-nav">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <div class="hero-identity">
+            <img src="img/foto.jpg" alt="Foto de Antonio Tavares" class="hero-avatar" />
+            <div>
+              <div class="status-badge">
+                <span class="pulse-dot"></span>
+                Disponível para novas oportunidades em TI
+              </div>
+              <h1>Antonio Tavares</h1>
+            </div>
+          </div>
+          <h2 class="typing-wrapper">
+            <span class="prompt">&gt;</span> <span id="typingText"></span><span class="cursor">_</span>
+          </h2>
+          <p class="hero-summary">
+            Profissional de tecnologia com sólida vivência prática em infraestrutura de redes, suporte técnico (Help Desk) e manutenção de hardwares. Focado em ambientes corporativos Windows/Linux, segurança e automação com Python.
+          </p>
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-primary">Entrar em Contato</a>
+            <a href="#experiencia" class="btn btn-secondary">Ver Experiência</a>
+          </div>
+          <div class="hero-meta">
+            <span>📍 Belém - PA</span>
+            <span>🌐 Inglês Nível B2</span>
+          </div>
+        </div>
+
+        <div class="hero-terminal reveal">
+          <div class="terminal-window">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="terminal-title">antonio@bel-infra:~</span>
+            </div>
+            <div class="terminal-body">
+              <p><span class="cmd-prompt">$</span> whoami</p>
+              <p class="cmd-out">Antonio Tavares — Analista de TI &amp; Redes</p>
+              <p><span class="cmd-prompt">$</span> cat stack.json</p>
+              <pre class="cmd-out">{
+  "os": ["Windows AD", "Debian", "Fedora"],
+  "automation": ["Python", "Bash"],
+  "languages": ["C#", "C++"],
+  "network": ["TCP/IP", "Cisco CCST", "CCNA 1"],
+  "focus": ["Infraestrutura", "Help Desk", "Segurança"]
+}</pre>
+              <p><span class="cmd-prompt">$</span> <span class="blink-block">█</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre / Resumo Profissional -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 01. PERFIL</span>
+          <h2>Resumo Profissional</h2>
+        </div>
+        <div class="about-card glass-card reveal">
+          <p>
+            Cursando o último semestre de <strong>Análise e Desenvolvimento de Sistemas</strong> na Universidade Estácio de Sá, uno base acadêmica à experiência prática em ambientes corporativos. Tenho vivência direta na administração de sistemas <strong>Windows (Active Directory)</strong>, conhecimento avançado em <strong>Linux (Fedora e Debian)</strong> e automação de rotinas com <strong>Python</strong> e <strong>Bash</strong>, além de conhecimentos em <strong>C#</strong> e <strong>C++</strong>.
+          </p>
+          <p>
+            Destaco-me pela boa comunicação, organização e foco no atendimento ágil para garantir a continuidade operacional e a satisfação do usuário final.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-value">AD &amp; Linux</span>
+              <span class="highlight-label">Administração de Sistemas</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-value">Cisco</span>
+              <span class="highlight-label">CCST Redes &amp; CCNA 1</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-value">Python / Bash</span>
+              <span class="highlight-label">Automação de Rotinas</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-value">Nível B2</span>
+              <span class="highlight-label">Inglês Intermediário/Avançado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Competências Técnicas -->
+    <section class="section" id="competencias">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 02. SKILLS</span>
+          <h2>Competências Técnicas</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card glass-card reveal">
+            <div class="skill-icon">⟨/⟩</div>
+            <h3>Programação &amp; Automação</h3>
+            <p>Automação de processos e rotinas operacionais com foco em eficiência e redução de tarefas manuais.</p>
+            <div class="tags">
+              <span>Python</span>
+              <span>Bash</span>
+              <span>C#</span>
+              <span>C++</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-icon">🌐</div>
+            <h3>Sistemas &amp; Redes</h3>
+            <p>Administração de ambientes corporativos, aplicação de políticas de segurança e virtualização.</p>
+            <div class="tags">
+              <span>Active Directory</span>
+              <span>TCP/IP</span>
+              <span>Debian</span>
+              <span>Fedora</span>
+              <span>Virtualização</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-icon">🛠️</div>
+            <h3>Suporte Técnico</h3>
+            <p>Atendimento técnico (Help Desk) presencial e remoto, com resolução ágil de incidentes de hardware e software.</p>
+            <div class="tags">
+              <span>Help Desk</span>
+              <span>Presencial</span>
+              <span>Remoto</span>
+              <span>Troubleshooting</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-icon">⚡</div>
+            <h3>Manutenção &amp; Eletrônica</h3>
+            <p>Diagnóstico e manutenção preventiva/corretiva em computadores, notebooks corporativos e nobreaks.</p>
+            <div class="tags">
+              <span>PCs &amp; Notebooks</span>
+              <span>Nobreaks</span>
+              <span>Eletrônica Básica</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="soft-skills glass-card reveal">
+          <h3>Diferenciais</h3>
+          <div class="tags">
+            <span>Base em Segurança da Informação</span>
+            <span>Comunicação Interpessoal</span>
+            <span>Trabalho em Equipe</span>
+            <span>Organização</span>
+            <span>Inglês B2</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiência Profissional -->
+    <section class="section" id="experiencia">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 03. TRAJETÓRIA</span>
+          <h2>Experiência Profissional</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item glass-card reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">Abril 2025 – Outubro 2026</span>
+              <span class="timeline-badge">Estágio</span>
+            </div>
+            <h3>Analista de Suporte Técnico em TI &amp; Redes</h3>
+            <h4 class="company-name">CODEM — Companhia de Desenvolvimento e Administração da Área Metropolitana de Belém</h4>
+            <ul class="timeline-list">
+              <li>Manutenção preventiva e corretiva em computadores, notebooks e equipamentos de informática corporativos.</li>
+              <li>Atuação direta na manutenção e suporte à infraestrutura de rede da companhia.</li>
+              <li>Gerenciamento de usuários e estações utilizando Active Directory (AD), aplicando políticas de segurança e controle de acesso.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formação e Certificações -->
+    <section class="section" id="formacao">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 04. EDUCAÇÃO</span>
+          <h2>Formação &amp; Certificações</h2>
+        </div>
+        <div class="edu-grid">
+          <div class="edu-card glass-card reveal">
+            <span class="edu-type">Graduação</span>
+            <h3>Análise e Desenvolvimento de Sistemas</h3>
+            <p class="edu-inst">Universidade Estácio de Sá</p>
+            <span class="edu-status">5º Semestre — Em conclusão</span>
+          </div>
+
+          <div class="edu-card glass-card reveal">
+            <span class="edu-type">Certificação</span>
+            <h3>Fundamentos de Redes Cisco (CCST Redes)</h3>
+            <p class="edu-inst">Cisco</p>
+            <span class="edu-status completed">Concluído</span>
+          </div>
+
+          <div class="edu-card glass-card reveal">
+            <span class="edu-type">Curso</span>
+            <h3>CCNA 1</h3>
+            <p class="edu-inst">Cisco NetAcademy &amp; Senac</p>
+            <span class="edu-status">Em andamento</span>
+          </div>
+
+          <div class="edu-card glass-card reveal">
+            <span class="edu-type">Capacitação</span>
+            <h3>Manutenção de Computadores</h3>
+            <p class="edu-inst">Instituto Ambient</p>
+            <p class="edu-desc">Instalação, manutenção e reparo de computadores.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section" id="contato">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 05. CONEXÃO</span>
+          <h2>Vamos Conversar?</h2>
+          <p class="section-subtitle">
+            Estou aberto a oportunidades como Analista de Suporte, Infraestrutura, Redes ou Desenvolvedor Júnior.
+          </p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <div class="contact-card glass-card">
+            <span class="contact-label">E-mail</span>
+            <p class="contact-value" id="emailValue">antoniotavrs.ti@gmail.com</p>
+            <div class="contact-actions">
+              <a href="mailto:antoniotavrs.ti@gmail.com" class="btn btn-primary btn-sm">Enviar e-mail</a>
+              <button class="btn btn-secondary btn-sm copy-btn" data-copy="antoniotavrs.ti@gmail.com">Copiar</button>
+            </div>
+          </div>
+
+
+          <div class="contact-card glass-card">
+            <span class="contact-label">Localização</span>
+            <p class="contact-value">Belém - Pará</p>
+            <span class="contact-note">Disponível presencial, híbrido ou remoto</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="currentYear"></span> Antonio Tavares. Todos os direitos reservados.</p>
+      <a href="#inicio" class="back-to-top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Copiado para a área de transferência!</div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
